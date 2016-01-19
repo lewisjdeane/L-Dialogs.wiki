@@ -1,1 +1,1 @@
-Welcome to the L-Dialogs wiki!
+[How to add aar to your application project](https://github.com/lewisjdeane/L-Dialogs/wiki/How-to-add-aar-to-your-application-project)
